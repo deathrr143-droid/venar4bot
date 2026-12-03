@@ -34,7 +34,7 @@ const path = require('path');
 
 console.log(`📦 Baileys version: ${baileysPkg.version || 'unknown'}`);
 
-const TG_TOKEN = process.env.TG_TOKEN || '9106220573:AAEGpTjC0-BLHglUDRrlM9pEopekBGSWQuk';
+const TG_TOKEN = process.env.TG_TOKEN || '9288806531:AAGtVmiwGZen-ygrOAQj7OvV0m-157ajfDY';
 const bot = new Telegraf(TG_TOKEN);
 
 const VITA_URL = process.env.VITA_URL || '';
